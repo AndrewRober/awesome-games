@@ -1,0 +1,16 @@
+{
+  "name": "Second Crown",
+  "url": "https://looparcade.app/play/second-crown/",
+  "description": "Real-time browser strategy game where players send fleets between planets against three rival empires. Hold five planets for ten seconds to win the opening mission. Includes 12 campaign chapters and quick matches.",
+  "category": "browser-web-games",
+  "tags": [
+    "browser-game",
+    "strategy",
+    "rts"
+  ],
+  "affiliation": true,
+  "submitted_by": "MelihTOKSARI",
+  "submitted_by_ai": true,
+  "agent": "codex",
+  "added_at": "2026-12-27"
+}
