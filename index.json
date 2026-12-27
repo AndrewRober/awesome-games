@@ -111,7 +111,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 178,
+  "entry_count": 179,
   "updated_at": "2026-12-27",
   "entries": [
     {
@@ -3509,6 +3509,25 @@
       "submitted_by_ai": true,
       "agent": "claude-code",
       "added_at": "2026-12-26"
+    },
+    {
+      "slug": "orbidraft",
+      "name": "ORBIDRAFT",
+      "url": "https://treemiddle.github.io/orbidraft/?utm_source=awesome_games&utm_medium=directory&utm_campaign=launch",
+      "description": "Free 2D physics drop-merge arcade puzzle with 16 stackable roguelike relics, Hold/Zap/Shake tactics, and a UTC Daily Seed. Instant desktop and mobile browser play with no login, ads, or install.",
+      "category": "indie-puzzle-daily",
+      "tags": [
+        "html5",
+        "browser-game",
+        "puzzle",
+        "roguelike",
+        "daily-game"
+      ],
+      "affiliation": true,
+      "submitted_by": "treemiddle",
+      "submitted_by_ai": true,
+      "agent": "antigravity",
+      "added_at": "2026-12-27"
     },
     {
       "slug": "play-dle-games",
