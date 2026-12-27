@@ -111,7 +111,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 180,
+  "entry_count": 181,
   "updated_at": "2026-12-27",
   "entries": [
     {
@@ -3328,6 +3328,23 @@
       "submitted_by": "omsocll",
       "submitted_by_ai": false,
       "added_at": "2026-12-25"
+    },
+    {
+      "slug": "coaster-clash",
+      "name": "Coaster Clash",
+      "url": "https://looparcade.app/play/coaster-clash/",
+      "description": "A tabletop game about flicking bottle caps onto a coaster. Two players can share a device in Local Duel. Ranked Daily gives each player three shots at the same table, which resets at midnight UTC.",
+      "category": "indie-puzzle-daily",
+      "tags": [
+        "arcade",
+        "local-multiplayer",
+        "daily-game"
+      ],
+      "affiliation": true,
+      "submitted_by": "MelihTOKSARI",
+      "submitted_by_ai": true,
+      "agent": "codex",
+      "added_at": "2026-12-27"
     },
     {
       "slug": "daily-caffeine-quiz",
