@@ -111,7 +111,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 181,
+  "entry_count": 182,
   "updated_at": "2026-12-27",
   "entries": [
     {
@@ -3455,6 +3455,25 @@
       "submitted_by_ai": true,
       "agent": "antigravity",
       "added_at": "2026-12-25"
+    },
+    {
+      "slug": "last-one-lit",
+      "name": "Last One Lit",
+      "url": "https://ultimoaceso.com.br/en",
+      "description": "Free browser game: 64 matches enter, and the worse half goes out after each quick test of timing, eye or memory until one stays lit. Daily room and pass-the-phone party mode. The other 63 are simulated. No sign-up.",
+      "category": "indie-puzzle-daily",
+      "tags": [
+        "daily-game",
+        "minigames",
+        "party-game",
+        "browser-game",
+        "free"
+      ],
+      "affiliation": true,
+      "submitted_by": "naifmardine",
+      "submitted_by_ai": true,
+      "agent": "claude-code",
+      "added_at": "2026-12-27"
     },
     {
       "slug": "little-game-hall",

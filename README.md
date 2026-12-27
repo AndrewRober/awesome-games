@@ -1,6 +1,6 @@
 # 🎮 Awesome Games
 
-[![Entries](https://img.shields.io/badge/verified_entries-181-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-182-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-games?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-games)
 [![Health Check](https://github.com/buttercannfly/awesome-games/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-games/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/games/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/games/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/games/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`181` active · `146` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`182` active · `146` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -42,16 +42,16 @@
 
 - [3Pick2](https://3pick2.com/) — Free no-login daily Pick 2, drop 1 dilemma game with hidden twists, witty roasts, and 1-link friend guessing challenges (#join=) in 5 languages. — `2026-12-27` · `#daily` `#puzzle` `#dilemma`
 - [Coaster Clash](https://looparcade.app/play/coaster-clash/) — A tabletop game about flicking bottle caps onto a coaster. Two players can share a device in Local Duel. Ranked Daily gives each player three shots at the same table, which resets at midnight UTC. — `2026-12-27` · `#arcade` `#local-multiplayer` `#daily-game`
+- [Last One Lit](https://ultimoaceso.com.br/en) — Free browser game: 64 matches enter, and the worse half goes out after each quick test of timing, eye or memory until one stays lit. Daily room and pass-the-phone party mode. The other 63 are simulated. No sign-up. — `2026-12-27` · `#daily-game` `#minigames` `#party-game`
 - [ORBIDRAFT](https://treemiddle.github.io/orbidraft/?utm_source=awesome_games&utm_medium=directory&utm_campaign=launch) — Free 2D physics drop-merge arcade puzzle with 16 stackable roguelike relics, Hold/Zap/Shake tactics, and a UTC Daily Seed. Instant desktop and mobile browser play with no login, ads, or install. — `2026-12-27` · `#html5` `#browser-game` `#puzzle`
 - [Second Crown](https://looparcade.app/play/second-crown/) — Real-time browser strategy game where players send fleets between planets against three rival empires. Hold five planets for ten seconds to win the opening mission. Includes 12 campaign chapters and quick matches. — `2026-12-27` · `#browser-game` `#strategy` `#rts`
 - [DraftBlind](https://draftblind.com/) — Free daily blind sports draft browser game (NBA 82-0, Soccer 38-0, NFL 17-0) with hidden eras and ratings (??), 5 slots + 1 bench, and an MIT vanilla JS 720-permutation optimal lineup solver. No login, no ads. — `★0` · `JavaScript` · `MIT` · [GitHub](https://github.com/sunrain113/blind-draft-720-solver) · `2026-12-26` · `#daily-game` `#sports` `#puzzle`
-- [Bookillion](https://bookillion.app/) — A daily book trivia game with seven timed prompts. Name a book or character in 25 seconds and earn more points for rarer answers. Includes unlimited practice. — `2026-12-26` · `#trivia` `#books` `#daily`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Browser & HTML5 Web Games (57)](#browser-html5-web-games) · [AI-Built & Vibe-Coded Games (23)](#ai-built-vibe-coded-games) · [Indie, Puzzle & Daily Games (18)](#indie-puzzle-daily-games) · [Open-Source Native & PC Games (1)](#open-source-native-pc-games) · [Multiplayer & .io Web Games (18)](#multiplayer-io-web-games) · [Terminal, CLI & Retro Games (5)](#terminal-cli-retro-games) · [Game Engines, Assets & AI GameDev Skills (57)](#game-engines-assets-ai-gamedev-skills) · [Other Playable Games & Interactive Toys (2)](#other-playable-games-interactive-toys)
+[Browser & HTML5 Web Games (57)](#browser-html5-web-games) · [AI-Built & Vibe-Coded Games (23)](#ai-built-vibe-coded-games) · [Indie, Puzzle & Daily Games (19)](#indie-puzzle-daily-games) · [Open-Source Native & PC Games (1)](#open-source-native-pc-games) · [Multiplayer & .io Web Games (18)](#multiplayer-io-web-games) · [Terminal, CLI & Retro Games (5)](#terminal-cli-retro-games) · [Game Engines, Assets & AI GameDev Skills (57)](#game-engines-assets-ai-gamedev-skills) · [Other Playable Games & Interactive Toys (2)](#other-playable-games-interactive-toys)
 
 ---
 
@@ -156,6 +156,7 @@
 - [Daily Caffeine Higher or Lower](https://www.prefecturestea.com/daily-caffeine-quiz) — Free daily 5-round browser trivia game comparing caffeine in matcha, gyokuro, hojicha, Japanese bottled teas, and coffee using MAFF and USDA data. — `#daily-game` `#trivia` `#higher-or-lower`
 - [DleCentral Original Daily Games](https://dlecentral.com/play) — Collection of 14 original zero-login daily browser games including Telemoji Daily, Gumivoo, Numble, and ClueGrid Spies with UTC resets and local streak tracking. — `#original-games` `#daily-puzzles` `#telemoji`
 - [Kintsugi Sand](https://sand.deepfundai.com/) — Free browser HTML5 falling-sand block puzzle on a 96x144 grid (~131 KiB single file, zero install, zero login, zero cookies). Drop blocks into mineral sand grains and bridge wall-to-wall for Golden Seam clears. Endless and Daily Sand UTC modes. — `#browser-game` `#html5` `#puzzle`
+- [Last One Lit](https://ultimoaceso.com.br/en) — Free browser game: 64 matches enter, and the worse half goes out after each quick test of timing, eye or memory until one stays lit. Daily room and pass-the-phone party mode. The other 63 are simulated. No sign-up. — `#daily-game` `#minigames` `#party-game`
 - [Name That Nightmare](https://dldlstjq1212-spec.itch.io/name-that-nightmare) — Daily browser guessing game: a monster is built shape by shape and you name it before it is finished. Same seven puzzles for everyone each day, 9 languages, no sign-up. — `#daily` `#puzzle` `#browser-game`
 - [ORBIDRAFT](https://treemiddle.github.io/orbidraft/?utm_source=awesome_games&utm_medium=directory&utm_campaign=launch) — Free 2D physics drop-merge arcade puzzle with 16 stackable roguelike relics, Hold/Zap/Shake tactics, and a UTC Daily Seed. Instant desktop and mobile browser play with no login, ads, or install. — `#html5` `#browser-game` `#puzzle`
 - [Play Dle Games](https://playdlegames.com/krillion-unlimited) — Free no-login browser puzzle hub featuring Krillion Unlimited, Spotle Movie, Dcdle, and instant-play daily games with spoiler-free friend challenge links. — `#daily-games` `#krillion-unlimited` `#browser-puzzles`
@@ -333,4 +334,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **181** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-27_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **182** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-27_
