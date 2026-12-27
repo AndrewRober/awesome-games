@@ -1,6 +1,6 @@
 # 🎮 Awesome Games
 
-[![Entries](https://img.shields.io/badge/verified_entries-182-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-183-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-games?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-games)
 [![Health Check](https://github.com/buttercannfly/awesome-games/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-games/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/games/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/games/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/games/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`182` active · `146` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`183` active · `146` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -45,13 +45,13 @@
 - [Last One Lit](https://ultimoaceso.com.br/en) — Free browser game: 64 matches enter, and the worse half goes out after each quick test of timing, eye or memory until one stays lit. Daily room and pass-the-phone party mode. The other 63 are simulated. No sign-up. — `2026-12-27` · `#daily-game` `#minigames` `#party-game`
 - [ORBIDRAFT](https://treemiddle.github.io/orbidraft/?utm_source=awesome_games&utm_medium=directory&utm_campaign=launch) — Free 2D physics drop-merge arcade puzzle with 16 stackable roguelike relics, Hold/Zap/Shake tactics, and a UTC Daily Seed. Instant desktop and mobile browser play with no login, ads, or install. — `2026-12-27` · `#html5` `#browser-game` `#puzzle`
 - [Second Crown](https://looparcade.app/play/second-crown/) — Real-time browser strategy game where players send fleets between planets against three rival empires. Hold five planets for ten seconds to win the opening mission. Includes 12 campaign chapters and quick matches. — `2026-12-27` · `#browser-game` `#strategy` `#rts`
-- [DraftBlind](https://draftblind.com/) — Free daily blind sports draft browser game (NBA 82-0, Soccer 38-0, NFL 17-0) with hidden eras and ratings (??), 5 slots + 1 bench, and an MIT vanilla JS 720-permutation optimal lineup solver. No login, no ads. — `★0` · `JavaScript` · `MIT` · [GitHub](https://github.com/sunrain113/blind-draft-720-solver) · `2026-12-26` · `#daily-game` `#sports` `#puzzle`
+- [SnakeRank](https://snakerank.app/) — Browser Snake game where players choose an indie app and play rounds to support it on a leaderboard. — `2026-12-27` · `#browser-game` `#snake` `#arcade`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Browser & HTML5 Web Games (57)](#browser-html5-web-games) · [AI-Built & Vibe-Coded Games (23)](#ai-built-vibe-coded-games) · [Indie, Puzzle & Daily Games (19)](#indie-puzzle-daily-games) · [Open-Source Native & PC Games (1)](#open-source-native-pc-games) · [Multiplayer & .io Web Games (18)](#multiplayer-io-web-games) · [Terminal, CLI & Retro Games (5)](#terminal-cli-retro-games) · [Game Engines, Assets & AI GameDev Skills (57)](#game-engines-assets-ai-gamedev-skills) · [Other Playable Games & Interactive Toys (2)](#other-playable-games-interactive-toys)
+[Browser & HTML5 Web Games (58)](#browser-html5-web-games) · [AI-Built & Vibe-Coded Games (23)](#ai-built-vibe-coded-games) · [Indie, Puzzle & Daily Games (19)](#indie-puzzle-daily-games) · [Open-Source Native & PC Games (1)](#open-source-native-pc-games) · [Multiplayer & .io Web Games (18)](#multiplayer-io-web-games) · [Terminal, CLI & Retro Games (5)](#terminal-cli-retro-games) · [Game Engines, Assets & AI GameDev Skills (57)](#game-engines-assets-ai-gamedev-skills) · [Other Playable Games & Interactive Toys (2)](#other-playable-games-interactive-toys)
 
 ---
 
@@ -114,6 +114,7 @@
 - [SameRound](https://sameroundgames.com/) — Curated directory of 30 instant-play browser games to play with friends across shared daily challenges, shareable score grids, and live rooms. — `#browser-game` `#daily-games` `#multiplayer`
 - [Second Crown](https://looparcade.app/play/second-crown/) — Real-time browser strategy game where players send fleets between planets against three rival empires. Hold five planets for ten seconds to win the opening mission. Includes 12 campaign chapters and quick matches. — `#browser-game` `#strategy` `#rts`
 - [Sleep Till 7](https://dldlstjq1212-spec.itch.io/sleep-till-7) — Browser survival game: dodge everyday nightmares from 11 PM to 7 AM, with a new boss every hour. Plays with one finger on phones, no install. — `#survival` `#html5` `#browser-game`
+- [SnakeRank](https://snakerank.app/) — Browser Snake game where players choose an indie app and play rounds to support it on a leaderboard. — `#browser-game` `#snake` `#arcade`
 - [Tapipop](https://tapipop.com/) — Warm sunlit instant-play HTML5 browser micro-game arcade featuring physics, daily puzzles, and mobile-first short games. — `#browser-game` `#html5` `#micro-games`
 - [Wonderlings](https://i18n.koudaiclick.com/) — An idle RPG for desktop and mobile browsers. Aim a ball to catch creatures, then put a creature and its evolution on the same team. Play as a guest for free. Beta progress resets at launch. — `#idle` `#creature-collector` `#rpg`
 - [Zeno Craft Arcade 3D](https://zeno-arcade-tma.pages.dev/) — Free browser and Telegram Mini App arcade with 36 handcrafted 3D WebGL mini games, playable instantly with a bilingual English and Chinese interface. — `#browser-game` `#3d` `#webgl`
@@ -334,4 +335,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **182** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-27_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **183** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-27_
