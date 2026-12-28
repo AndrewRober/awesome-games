@@ -1,0 +1,23 @@
+{
+  "name": "WindPark",
+  "url": "https://windparksim.com/",
+  "description": "Windows 10/11 standalone deep-technical simulation game of a utility-scale wind power plant.",
+  "category": "open-source-games",
+  "tags": [
+    "simulation",
+    "technical",
+    "realistic",
+    "indie",
+    "singleplayer"
+  ],
+  "github": "https://github.com/WindParkSim/WindPark",
+  "affiliation": true,
+  "submitted_by": "YTUsul",
+  "submitted_by_ai": false,
+  "agent": "human",
+  "added_at": "2026-12-28",
+  "pushed_at": "2026-12-28",
+  "stars": 0,
+  "language": "C#",
+  "license": "MIT"
+}
