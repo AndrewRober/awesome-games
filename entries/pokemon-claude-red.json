@@ -10,11 +10,14 @@
     "claude-code"
   ],
   "github": "https://github.com/levy-street/pokemon-claude-red",
-  "stars": 80,
+  "stars": 81,
   "language": "JavaScript",
   "pushed_at": "2026-09-30",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 80,
+  "stars_delta_7d": 1,
+  "checked_at": "2026-12-28"
 }

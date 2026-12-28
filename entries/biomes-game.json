@@ -11,11 +11,14 @@
   ],
   "github": "https://github.com/ill-inc/biomes-game",
   "license": "MIT",
-  "stars": 2689,
+  "stars": 2692,
   "language": "TypeScript",
   "pushed_at": "2026-05-16",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 2689,
+  "stars_delta_7d": 3,
+  "checked_at": "2026-12-28"
 }

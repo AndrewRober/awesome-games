@@ -10,11 +10,14 @@
     "puzzle"
   ],
   "github": "https://github.com/sharkdp/curiosity",
-  "stars": 130,
+  "stars": 131,
   "language": "HTML",
   "pushed_at": "2026-10-11",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 130,
+  "stars_delta_7d": 1,
+  "checked_at": "2026-12-28"
 }

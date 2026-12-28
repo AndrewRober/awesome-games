@@ -11,11 +11,14 @@
   ],
   "github": "https://github.com/RodrigoDornelles/npm-gamepadzilla",
   "license": "AGPL-3.0",
-  "stars": 56,
+  "stars": 55,
   "language": "TypeScript",
   "pushed_at": "2026-03-01",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 56,
+  "stars_delta_7d": 0,
+  "checked_at": "2026-12-28"
 }

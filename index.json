@@ -194,9 +194,12 @@
       "submitted_by_ai": true,
       "agent": "seed",
       "added_at": "2026-12-19",
-      "stars": 13540,
+      "stars": 13555,
       "pushed_at": "2024-10-24",
-      "language": "JavaScript"
+      "language": "JavaScript",
+      "stars_prev": 13540,
+      "stars_delta_7d": 15,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "egret-core",
@@ -211,13 +214,16 @@
         "html5-game"
       ],
       "github": "https://github.com/egret-labs/egret-core",
-      "stars": 4027,
+      "stars": 4026,
       "language": "JavaScript",
       "pushed_at": "2022-07-20",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 4027,
+      "stars_delta_7d": 0,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "openfrontio",
@@ -255,13 +261,16 @@
       ],
       "github": "https://github.com/ill-inc/biomes-game",
       "license": "MIT",
-      "stars": 2689,
+      "stars": 2692,
       "language": "TypeScript",
       "pushed_at": "2026-05-16",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 2689,
+      "stars_delta_7d": 3,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "hextris",
@@ -279,9 +288,12 @@
       "submitted_by_ai": true,
       "agent": "seed",
       "added_at": "2026-12-19",
-      "stars": 2455,
+      "stars": 2461,
       "pushed_at": "2023-05-13",
-      "language": "JavaScript"
+      "language": "JavaScript",
+      "stars_prev": 2455,
+      "stars_delta_7d": 6,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "cube-composer",
@@ -303,7 +315,8 @@
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "ancientbeast",
@@ -406,13 +419,16 @@
       ],
       "github": "https://github.com/rohitg00/k8sgames",
       "license": "Apache-2.0",
-      "stars": 1535,
+      "stars": 1537,
       "language": "JavaScript",
       "pushed_at": "2026-04-28",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 1535,
+      "stars_delta_7d": 2,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "daxigua",
@@ -448,13 +464,16 @@
         "coding-challenge"
       ],
       "github": "https://github.com/Metroxe/one-html-page-challenge",
-      "stars": 1423,
+      "stars": 1427,
       "language": "HTML",
       "pushed_at": "2026-09-21",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 1423,
+      "stars_delta_7d": 4,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "mykonos-island-voxels",
@@ -470,13 +489,16 @@
       ],
       "github": "https://github.com/boona13/mykonos-island-voxels",
       "license": "MIT",
-      "stars": 1075,
+      "stars": 1076,
       "language": "JavaScript",
       "pushed_at": "2026-05-14",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 1075,
+      "stars_delta_7d": 1,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "ts-redalert2",
@@ -520,7 +542,8 @@
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "rea-games",
@@ -558,13 +581,16 @@
       ],
       "github": "https://github.com/Kaetram/Kaetram-Open",
       "license": "MPL-2.0",
-      "stars": 764,
+      "stars": 766,
       "language": "TypeScript",
       "pushed_at": "2026-10-13",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 764,
+      "stars_delta_7d": 2,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "aurora-os-js",
@@ -580,13 +606,16 @@
       ],
       "github": "https://github.com/mental-os/Aurora-OS.js",
       "license": "AGPL-3.0",
-      "stars": 760,
+      "stars": 761,
       "language": "TypeScript",
       "pushed_at": "2026-03-13",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 760,
+      "stars_delta_7d": 1,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "leonida",
@@ -602,13 +631,16 @@
       ],
       "github": "https://github.com/bridge-mind/leonida",
       "license": "MIT",
-      "stars": 743,
+      "stars": 756,
       "language": "TypeScript",
       "pushed_at": "2026-09-02",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 743,
+      "stars_delta_7d": 13,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "ion-sound",
@@ -630,7 +662,8 @@
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "internalbeyond",
@@ -649,6 +682,31 @@
       "submitted_by_ai": false,
       "agent": "curated-seed",
       "added_at": "2026-12-19"
+    },
+    {
+      "slug": "guizang-game-skill",
+      "name": "Guizang Game Skill",
+      "url": "https://github.com/op7418/guizang-game-skill",
+      "description": "歸藏 Game Skill：让 AI 从零做出能在浏览器里玩的 3D 动作游戏，附可玩演示《雾锁山门》。Agent skill for Claude Code / Codex that builds a playable browser 3D action game with AI-generated assets (three.js, single-HTML). Playable demo included.",
+      "category": "ai-vibe-coded-games",
+      "tags": [
+        "3d-game",
+        "action-game",
+        "agent-skills",
+        "ai-agents"
+      ],
+      "github": "https://github.com/op7418/guizang-game-skill",
+      "license": "AGPL-3.0",
+      "stars": 694,
+      "language": "JavaScript",
+      "pushed_at": "2026-11-11",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19",
+      "stars_prev": 635,
+      "stars_delta_7d": 59,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "scribble-rs",
@@ -686,35 +744,16 @@
       ],
       "github": "https://github.com/MarketingPipeline/Termino.js",
       "license": "MIT",
-      "stars": 645,
+      "stars": 644,
       "language": "JavaScript",
       "pushed_at": "2024-07-09",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
-    },
-    {
-      "slug": "guizang-game-skill",
-      "name": "Guizang Game Skill",
-      "url": "https://github.com/op7418/guizang-game-skill",
-      "description": "歸藏 Game Skill：让 AI 从零做出能在浏览器里玩的 3D 动作游戏，附可玩演示《雾锁山门》。Agent skill for Claude Code / Codex that builds a playable browser 3D action game with AI-generated assets (three.js, single-HTML). Playable demo included.",
-      "category": "ai-vibe-coded-games",
-      "tags": [
-        "3d-game",
-        "action-game",
-        "agent-skills",
-        "ai-agents"
-      ],
-      "github": "https://github.com/op7418/guizang-game-skill",
-      "license": "AGPL-3.0",
-      "stars": 635,
-      "language": "JavaScript",
-      "pushed_at": "2026-11-11",
-      "submitted_by": "buttercannfly",
-      "submitted_by_ai": false,
-      "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 645,
+      "stars_delta_7d": 0,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "taoyuan",
@@ -729,13 +768,16 @@
         "indie-game"
       ],
       "github": "https://github.com/setube/taoyuan",
-      "stars": 631,
+      "stars": 638,
       "language": "TypeScript",
       "pushed_at": "2026-10-29",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 631,
+      "stars_delta_7d": 7,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "reldens",
@@ -795,13 +837,16 @@
       ],
       "github": "https://github.com/PrismarineJS/prismarine-web-client",
       "license": "MIT",
-      "stars": 565,
+      "stars": 566,
       "language": "JavaScript",
       "pushed_at": "2026-10-06",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 565,
+      "stars_delta_7d": 1,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "phasereditor2d-v3",
@@ -817,13 +862,16 @@
       ],
       "github": "https://github.com/PhaserEditor2D/PhaserEditor2D-v3",
       "license": "MIT",
-      "stars": 506,
+      "stars": 507,
       "language": "JavaScript",
       "pushed_at": "2024-04-25",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 506,
+      "stars_delta_7d": 1,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "sandboxels",
@@ -838,13 +886,16 @@
         "cellular-automaton"
       ],
       "github": "https://github.com/R74nCom/sandboxels",
-      "stars": 502,
+      "stars": 504,
       "language": "JavaScript",
       "pushed_at": "2026-06-03",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 502,
+      "stars_delta_7d": 2,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "inkline-town",
@@ -882,13 +933,16 @@
       ],
       "github": "https://github.com/SoftbearStudios/mk48",
       "license": "AGPL-3.0",
-      "stars": 456,
+      "stars": 457,
       "language": "Rust",
       "pushed_at": "2025-08-11",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 456,
+      "stars_delta_7d": 1,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "example-io-game",
@@ -910,7 +964,8 @@
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "world-taste",
@@ -954,7 +1009,8 @@
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "html5-asteroids",
@@ -976,7 +1032,8 @@
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "type-pal",
@@ -1020,7 +1077,8 @@
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "eagler-touhou",
@@ -1062,7 +1120,8 @@
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "the-tale",
@@ -1078,13 +1137,16 @@
       ],
       "github": "https://github.com/the-tale/the-tale",
       "license": "BSD-3-Clause",
-      "stars": 298,
+      "stars": 299,
       "language": "Python",
       "pushed_at": "2025-01-07",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 298,
+      "stars_delta_7d": 1,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "seriesoftubes",
@@ -1193,7 +1255,8 @@
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "scam-with-your-friends-web",
@@ -1209,13 +1272,16 @@
       ],
       "github": "https://github.com/mrzh7/scam-with-your-friends-web",
       "license": "MIT",
-      "stars": 263,
+      "stars": 262,
       "language": "TypeScript",
       "pushed_at": "2026-11-01",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 263,
+      "stars_delta_7d": 0,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "voidstruck",
@@ -1256,7 +1322,8 @@
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "pillage-first-ask-questions-later",
@@ -1300,7 +1367,8 @@
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "onslaught-arena",
@@ -1318,7 +1386,8 @@
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "thehumanbox",
@@ -1343,6 +1412,30 @@
       "added_at": "2026-12-19"
     },
     {
+      "slug": "openpanzer",
+      "name": "openpanzer",
+      "url": "https://github.com/nicupavel/openpanzer",
+      "description": "Javascript/HTML5 rewrite of Panzer General 2 game",
+      "category": "browser-web-games",
+      "tags": [
+        "browser-game",
+        "cross-platform",
+        "game",
+        "html5"
+      ],
+      "github": "https://github.com/nicupavel/openpanzer",
+      "stars": 197,
+      "language": "JavaScript",
+      "pushed_at": "2021-02-27",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19",
+      "stars_prev": 196,
+      "stars_delta_7d": 1,
+      "checked_at": "2026-12-28"
+    },
+    {
       "slug": "third-person-mc",
       "name": "Third Person MC",
       "url": "https://github.com/hexianWeb/Third-Person-MC",
@@ -1356,34 +1449,16 @@
       ],
       "github": "https://github.com/hexianWeb/Third-Person-MC",
       "license": "MIT",
-      "stars": 198,
+      "stars": 197,
       "language": "JavaScript",
       "pushed_at": "2026-07-27",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
-    },
-    {
-      "slug": "openpanzer",
-      "name": "openpanzer",
-      "url": "https://github.com/nicupavel/openpanzer",
-      "description": "Javascript/HTML5 rewrite of Panzer General 2 game",
-      "category": "browser-web-games",
-      "tags": [
-        "browser-game",
-        "cross-platform",
-        "game",
-        "html5"
-      ],
-      "github": "https://github.com/nicupavel/openpanzer",
-      "stars": 196,
-      "language": "JavaScript",
-      "pushed_at": "2021-02-27",
-      "submitted_by": "buttercannfly",
-      "submitted_by_ai": false,
-      "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 198,
+      "stars_delta_7d": 0,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "webgamedev",
@@ -1426,7 +1501,8 @@
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "kiomet",
@@ -1448,7 +1524,8 @@
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "vlackjack",
@@ -1469,7 +1546,32 @@
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "gta-vice-city-wasm",
+      "name": "Gta Vice City Wasm",
+      "url": "https://github.com/joncodeofficial/gta-vice-city-wasm",
+      "description": "GTA: Vice City in your browser — WebAssembly ️ , OPFS , Service Worker , fully offline. No CDN, no server.",
+      "category": "multiplayer-io-games",
+      "tags": [
+        "browser-game",
+        "game",
+        "wasm",
+        "webassembly"
+      ],
+      "github": "https://github.com/joncodeofficial/gta-vice-city-wasm",
+      "stars": 174,
+      "language": "JavaScript",
+      "pushed_at": "2026-12-26",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19",
+      "stars_prev": 172,
+      "stars_delta_7d": 2,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "royalur-net",
@@ -1491,28 +1593,8 @@
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
-    },
-    {
-      "slug": "gta-vice-city-wasm",
-      "name": "Gta Vice City Wasm",
-      "url": "https://github.com/joncodeofficial/gta-vice-city-wasm",
-      "description": "GTA: Vice City in your browser — WebAssembly ️ , OPFS , Service Worker , fully offline. No CDN, no server.",
-      "category": "multiplayer-io-games",
-      "tags": [
-        "browser-game",
-        "game",
-        "wasm",
-        "webassembly"
-      ],
-      "github": "https://github.com/joncodeofficial/gta-vice-city-wasm",
-      "stars": 172,
-      "language": "JavaScript",
-      "pushed_at": "2026-11-12",
-      "submitted_by": "buttercannfly",
-      "submitted_by_ai": false,
-      "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "sakura-fantasy",
@@ -1534,6 +1616,30 @@
       "submitted_by_ai": false,
       "agent": "curated-seed",
       "added_at": "2026-12-19"
+    },
+    {
+      "slug": "bo1-zombies-coop",
+      "name": "Bo1 Zombies Coop",
+      "url": "https://github.com/AllanLotta/bo1-zombies-coop",
+      "description": "Play Black Ops 1 Zombies in the browser with up to 4 friends online. Free Chrome extension for vel.gg/bsz: co-op multiplayer, shared lobby, controller support, Kino der Toten and all 10 maps.",
+      "category": "multiplayer-io-games",
+      "tags": [
+        "black-ops-1",
+        "black-ops-zombies",
+        "bo1",
+        "browser-game"
+      ],
+      "github": "https://github.com/AllanLotta/bo1-zombies-coop",
+      "stars": 169,
+      "language": "JavaScript",
+      "pushed_at": "2026-10-19",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19",
+      "stars_prev": 150,
+      "stars_delta_7d": 19,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "empire-at-war-browser-edition",
@@ -1576,7 +1682,8 @@
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "flare",
@@ -1635,13 +1742,16 @@
       ],
       "github": "https://github.com/makaroni4/guitar_bro",
       "license": "MIT",
-      "stars": 159,
+      "stars": 160,
       "language": "JavaScript",
       "pushed_at": "2018-03-15",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 159,
+      "stars_delta_7d": 1,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "opentes3",
@@ -1685,7 +1795,8 @@
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "the-matrix-effect",
@@ -1707,28 +1818,8 @@
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
-    },
-    {
-      "slug": "bo1-zombies-coop",
-      "name": "Bo1 Zombies Coop",
-      "url": "https://github.com/AllanLotta/bo1-zombies-coop",
-      "description": "Play Black Ops 1 Zombies in the browser with up to 4 friends online. Free Chrome extension for vel.gg/bsz: co-op multiplayer, shared lobby, controller support, Kino der Toten and all 10 maps.",
-      "category": "multiplayer-io-games",
-      "tags": [
-        "black-ops-1",
-        "black-ops-zombies",
-        "bo1",
-        "browser-game"
-      ],
-      "github": "https://github.com/AllanLotta/bo1-zombies-coop",
-      "stars": 150,
-      "language": "JavaScript",
-      "pushed_at": "2026-10-19",
-      "submitted_by": "buttercannfly",
-      "submitted_by_ai": false,
-      "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "infinite-pokemon",
@@ -1744,13 +1835,16 @@
       ],
       "github": "https://github.com/Shellishack/infinite-pokemon",
       "license": "MIT",
-      "stars": 146,
+      "stars": 147,
       "language": "TypeScript",
       "pushed_at": "2026-09-20",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 146,
+      "stars_delta_7d": 1,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "archaicquest",
@@ -1772,7 +1866,8 @@
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "openworld",
@@ -1894,13 +1989,16 @@
         "html5-game"
       ],
       "github": "https://github.com/scottschiller/ArmorAlley",
-      "stars": 133,
+      "stars": 134,
       "language": "JavaScript",
       "pushed_at": "2026-06-16",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 133,
+      "stars_delta_7d": 1,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "operation-ironhold",
@@ -1916,13 +2014,40 @@
       ],
       "github": "https://github.com/StarKnightt/operation-ironhold",
       "license": "MIT",
-      "stars": 132,
+      "stars": 133,
       "language": "HTML",
       "pushed_at": "2026-11-03",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 132,
+      "stars_delta_7d": 1,
+      "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "curiosity",
+      "name": "curiosity",
+      "url": "https://github.com/sharkdp/curiosity",
+      "description": "How far does your curiosity take you?",
+      "category": "browser-web-games",
+      "tags": [
+        "browser-game",
+        "math",
+        "programming",
+        "puzzle"
+      ],
+      "github": "https://github.com/sharkdp/curiosity",
+      "stars": 131,
+      "language": "HTML",
+      "pushed_at": "2026-10-11",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19",
+      "stars_prev": 130,
+      "stars_delta_7d": 1,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "snake-game",
@@ -1944,28 +2069,8 @@
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
-    },
-    {
-      "slug": "curiosity",
-      "name": "curiosity",
-      "url": "https://github.com/sharkdp/curiosity",
-      "description": "How far does your curiosity take you?",
-      "category": "browser-web-games",
-      "tags": [
-        "browser-game",
-        "math",
-        "programming",
-        "puzzle"
-      ],
-      "github": "https://github.com/sharkdp/curiosity",
-      "stars": 130,
-      "language": "HTML",
-      "pushed_at": "2026-10-11",
-      "submitted_by": "buttercannfly",
-      "submitted_by_ai": false,
-      "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "playload",
@@ -2009,7 +2114,8 @@
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "game-off-2017",
@@ -2031,7 +2137,8 @@
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "the-browsing-of-isaac",
@@ -2139,7 +2246,8 @@
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "dream-arcade-demo",
@@ -2224,7 +2332,8 @@
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "d2-web",
@@ -2263,11 +2372,12 @@
       "github": "https://github.com/eliasku/13",
       "stars": 100,
       "language": "TypeScript",
-      "pushed_at": "2023-07-24",
+      "pushed_at": "2026-12-22",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "pac-fpom",
@@ -2288,7 +2398,8 @@
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "baghchal",
@@ -2310,7 +2421,8 @@
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "taipo",
@@ -2331,7 +2443,8 @@
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "hormuz-minesweeper",
@@ -2352,7 +2465,8 @@
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "jigs-rpg-engine",
@@ -2374,7 +2488,8 @@
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "oauthapp",
@@ -2396,7 +2511,8 @@
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "neon-zenith",
@@ -2461,7 +2577,8 @@
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "parachuting-robots",
@@ -2482,7 +2599,32 @@
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "pokemon-claude-red",
+      "name": "Pokemon Claude Red",
+      "url": "https://github.com/levy-street/pokemon-claude-red",
+      "description": "Pokémon Red, rebuilt from raw pixels by Claude Opus 5.5. Every sprite, tile, battle effect and song is code: zero image files. Plays in the browser.",
+      "category": "ai-vibe-coded-games",
+      "tags": [
+        "ai",
+        "browser-game",
+        "claude",
+        "claude-code"
+      ],
+      "github": "https://github.com/levy-street/pokemon-claude-red",
+      "stars": 81,
+      "language": "JavaScript",
+      "pushed_at": "2026-09-30",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19",
+      "stars_prev": 80,
+      "stars_delta_7d": 1,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "fifteen-puzzle-maker",
@@ -2504,28 +2646,8 @@
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
-    },
-    {
-      "slug": "pokemon-claude-red",
-      "name": "Pokemon Claude Red",
-      "url": "https://github.com/levy-street/pokemon-claude-red",
-      "description": "Pokémon Red, rebuilt from raw pixels by Claude Opus 5.5. Every sprite, tile, battle effect and song is code: zero image files. Plays in the browser.",
-      "category": "ai-vibe-coded-games",
-      "tags": [
-        "ai",
-        "browser-game",
-        "claude",
-        "claude-code"
-      ],
-      "github": "https://github.com/levy-street/pokemon-claude-red",
-      "stars": 80,
-      "language": "JavaScript",
-      "pushed_at": "2026-09-30",
-      "submitted_by": "buttercannfly",
-      "submitted_by_ai": false,
-      "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "blastar",
@@ -2547,7 +2669,8 @@
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "diablo-web",
@@ -2590,7 +2713,8 @@
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "yunyin-xiuxian",
@@ -2698,7 +2822,8 @@
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "horse-racing-game-javascript",
@@ -2720,7 +2845,8 @@
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "kinema",
@@ -2763,7 +2889,8 @@
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "qwasm",
@@ -2784,7 +2911,8 @@
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "qwasm2",
@@ -2805,7 +2933,8 @@
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "serpbyte",
@@ -2826,7 +2955,8 @@
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "openguessr",
@@ -2932,7 +3062,8 @@
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "npm-gamepadzilla",
@@ -2948,13 +3079,16 @@
       ],
       "github": "https://github.com/RodrigoDornelles/npm-gamepadzilla",
       "license": "AGPL-3.0",
-      "stars": 56,
+      "stars": 55,
       "language": "TypeScript",
       "pushed_at": "2026-03-01",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 56,
+      "stars_delta_7d": 0,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "volt-4wd",
@@ -2997,7 +3131,8 @@
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "pixi-reels",
@@ -3082,7 +3217,8 @@
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "harvest-moon-phaser3-game",
@@ -3103,7 +3239,8 @@
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "the-unfinished-hand-online",
@@ -3147,7 +3284,8 @@
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "dot-world-maker",
@@ -3169,7 +3307,8 @@
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "phaser-node-kit",
@@ -3190,7 +3329,8 @@
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "dsh-game-tidemark",
@@ -3235,7 +3375,8 @@
       "added_at": "2026-12-23",
       "pushed_at": "2026-12-23",
       "stars": 0,
-      "language": "HTML"
+      "language": "HTML",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "draftblind",
@@ -3258,7 +3399,8 @@
       "added_at": "2026-12-26",
       "pushed_at": "2026-12-20",
       "stars": 0,
-      "language": "JavaScript"
+      "language": "JavaScript",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "windpark",
@@ -3284,7 +3426,8 @@
       "language": "C#",
       "license": "MIT",
       "verified_badge": true,
-      "badge_verified_at": "2026-12-28"
+      "badge_verified_at": "2026-12-28",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "3pick2",
@@ -3302,7 +3445,8 @@
       "affiliation": true,
       "submitted_by": "wuxianzhiai",
       "submitted_by_ai": false,
-      "added_at": "2026-12-27"
+      "added_at": "2026-12-27",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "blackhead-removal-game",
@@ -3321,7 +3465,8 @@
       "submitted_by": "love05021103-ctrl",
       "submitted_by_ai": true,
       "agent": "claude-code",
-      "added_at": "2026-12-28"
+      "added_at": "2026-12-28",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "block-puzzle-torture-jelly",
@@ -3340,7 +3485,8 @@
       "submitted_by": "love05021103-ctrl",
       "submitted_by_ai": true,
       "agent": "claude-code",
-      "added_at": "2026-12-28"
+      "added_at": "2026-12-28",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "bookillion",
@@ -3356,7 +3502,8 @@
       "submitted_by": "diaozxin007",
       "submitted_by_ai": true,
       "agent": "codex",
-      "added_at": "2026-12-26"
+      "added_at": "2026-12-26",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "bopbop",
@@ -3373,7 +3520,8 @@
       "submitted_by": "zhangdashan",
       "submitted_by_ai": true,
       "agent": "codex",
-      "added_at": "2026-12-22"
+      "added_at": "2026-12-22",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "chainlet",
@@ -3391,7 +3539,8 @@
       "affiliation": true,
       "submitted_by": "omsocll",
       "submitted_by_ai": false,
-      "added_at": "2026-12-25"
+      "added_at": "2026-12-25",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "coaster-clash",
@@ -3408,7 +3557,8 @@
       "submitted_by": "MelihTOKSARI",
       "submitted_by_ai": true,
       "agent": "codex",
-      "added_at": "2026-12-27"
+      "added_at": "2026-12-27",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "daily-caffeine-quiz",
@@ -3427,7 +3577,8 @@
       "submitted_by": "carrabre",
       "submitted_by_ai": true,
       "agent": "antigravity",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "died-here-the-shifting-hall",
@@ -3445,7 +3596,8 @@
       "submitted_by": "trungpro5398",
       "submitted_by_ai": true,
       "agent": "codex",
-      "added_at": "2026-12-28"
+      "added_at": "2026-12-28",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "dlecentral-original-daily-games",
@@ -3462,7 +3614,8 @@
       "submitted_by": "Alexlovereading",
       "submitted_by_ai": true,
       "agent": "antigravity",
-      "added_at": "2026-12-22"
+      "added_at": "2026-12-22",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "dust-circuit",
@@ -3481,7 +3634,8 @@
       "submitted_by": "alandebortolo",
       "submitted_by_ai": true,
       "agent": "claude-code",
-      "added_at": "2026-12-23"
+      "added_at": "2026-12-23",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "finnbots-games",
@@ -3498,7 +3652,8 @@
       "submitted_by": "FinnBots",
       "submitted_by_ai": true,
       "agent": "claude-code",
-      "added_at": "2026-12-22"
+      "added_at": "2026-12-22",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "ikar",
@@ -3517,7 +3672,8 @@
       "submitted_by": "nikb12e",
       "submitted_by_ai": true,
       "agent": "claude",
-      "added_at": "2026-12-24"
+      "added_at": "2026-12-24",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "kintsugi-sand",
@@ -3536,7 +3692,8 @@
       "submitted_by": "lsustc",
       "submitted_by_ai": true,
       "agent": "antigravity",
-      "added_at": "2026-12-25"
+      "added_at": "2026-12-25",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "last-one-lit",
@@ -3555,7 +3712,8 @@
       "submitted_by": "naifmardine",
       "submitted_by_ai": true,
       "agent": "claude-code",
-      "added_at": "2026-12-27"
+      "added_at": "2026-12-27",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "little-game-hall",
@@ -3573,7 +3731,8 @@
       "affiliation": true,
       "submitted_by": "qiaoshouqing",
       "submitted_by_ai": true,
-      "added_at": "2026-12-24"
+      "added_at": "2026-12-24",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "lucid-dream-hero",
@@ -3592,7 +3751,8 @@
       "submitted_by": "dldlstjq1212-spec",
       "submitted_by_ai": true,
       "agent": "claude-code",
-      "added_at": "2026-12-26"
+      "added_at": "2026-12-26",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "magestican-studios-games-for-kids-by-age",
@@ -3611,7 +3771,8 @@
       "submitted_by": "magestican",
       "submitted_by_ai": true,
       "agent": "claude-code",
-      "added_at": "2026-12-28"
+      "added_at": "2026-12-28",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "nabendu-games",
@@ -3627,7 +3788,8 @@
       "submitted_by": "nabendu82",
       "submitted_by_ai": true,
       "agent": "claude-code",
-      "added_at": "2026-12-23"
+      "added_at": "2026-12-23",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "name-that-nightmare",
@@ -3645,7 +3807,8 @@
       "submitted_by": "dldlstjq1212-spec",
       "submitted_by_ai": true,
       "agent": "claude-code",
-      "added_at": "2026-12-26"
+      "added_at": "2026-12-26",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "orbidraft",
@@ -3664,7 +3827,8 @@
       "submitted_by": "treemiddle",
       "submitted_by_ai": true,
       "agent": "antigravity",
-      "added_at": "2026-12-27"
+      "added_at": "2026-12-27",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "pass-the-fire-chaharshanbe-suri",
@@ -3683,7 +3847,8 @@
       "submitted_by": "AIdevdoer",
       "submitted_by_ai": true,
       "agent": "claude-code",
-      "added_at": "2026-12-28"
+      "added_at": "2026-12-28",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "play-dle-games",
@@ -3700,7 +3865,8 @@
       "submitted_by": "Alexlovereading",
       "submitted_by_ai": true,
       "agent": "antigravity",
-      "added_at": "2026-12-22"
+      "added_at": "2026-12-22",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "playfind",
@@ -3717,7 +3883,8 @@
       "affiliation": true,
       "submitted_by": "liuhaoyu9019",
       "submitted_by_ai": true,
-      "added_at": "2026-12-23"
+      "added_at": "2026-12-23",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "puzzle-fern",
@@ -3736,7 +3903,8 @@
       "submitted_by": "soler-yang",
       "submitted_by_ai": true,
       "agent": "antigravity",
-      "added_at": "2026-12-21"
+      "added_at": "2026-12-21",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "rune-ricochet",
@@ -3755,7 +3923,8 @@
       "submitted_by": "lsustc",
       "submitted_by_ai": true,
       "agent": "antigravity",
-      "added_at": "2026-12-25"
+      "added_at": "2026-12-25",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "sameround",
@@ -3773,7 +3942,8 @@
       "submitted_by": "yingjieapple2026-tech",
       "submitted_by_ai": true,
       "agent": "antigravity",
-      "added_at": "2026-12-22"
+      "added_at": "2026-12-22",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "second-crown",
@@ -3790,7 +3960,8 @@
       "submitted_by": "MelihTOKSARI",
       "submitted_by_ai": true,
       "agent": "codex",
-      "added_at": "2026-12-27"
+      "added_at": "2026-12-27",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "sleep-till-7",
@@ -3808,7 +3979,8 @@
       "submitted_by": "dldlstjq1212-spec",
       "submitted_by_ai": true,
       "agent": "claude-code",
-      "added_at": "2026-12-26"
+      "added_at": "2026-12-26",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "smuk",
@@ -3827,7 +3999,8 @@
       "submitted_by": "nikb12e",
       "submitted_by_ai": true,
       "agent": "claude",
-      "added_at": "2026-12-24"
+      "added_at": "2026-12-24",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "snakerank",
@@ -3845,7 +4018,8 @@
       "submitted_by": "jokerz-630",
       "submitted_by_ai": true,
       "agent": "grok-bot",
-      "added_at": "2026-12-27"
+      "added_at": "2026-12-27",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "sortbot",
@@ -3862,7 +4036,8 @@
       "submitted_by": "FinnBots",
       "submitted_by_ai": true,
       "agent": "claude-code",
-      "added_at": "2026-12-22"
+      "added_at": "2026-12-22",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "spinwheelsocial",
@@ -3879,7 +4054,8 @@
       "submitted_by": "Alexlovereading",
       "submitted_by_ai": true,
       "agent": "antigravity",
-      "added_at": "2026-12-22"
+      "added_at": "2026-12-22",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "sundial-strait",
@@ -3896,7 +4072,8 @@
       "affiliation": true,
       "submitted_by": "Lz020316",
       "submitted_by_ai": true,
-      "added_at": "2026-12-24"
+      "added_at": "2026-12-24",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "tapipop",
@@ -3912,7 +4089,8 @@
       "submitted_by": "buttercannfly",
       "submitted_by_ai": true,
       "agent": "seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "trionine",
@@ -3930,7 +4108,8 @@
       "submitted_by": "molimao",
       "submitted_by_ai": true,
       "agent": "claude-code",
-      "added_at": "2026-12-25"
+      "added_at": "2026-12-25",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "viro-be-the-outbreak",
@@ -3950,8 +4129,8 @@
       "submitted_by_ai": true,
       "agent": "claude-code",
       "added_at": "2026-12-25",
-      "verified_badge": true,
-      "badge_verified_at": "2026-12-25"
+      "consecutive_failures": 1,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "wonderlings",

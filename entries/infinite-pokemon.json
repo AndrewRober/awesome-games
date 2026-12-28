@@ -11,11 +11,14 @@
   ],
   "github": "https://github.com/Shellishack/infinite-pokemon",
   "license": "MIT",
-  "stars": 146,
+  "stars": 147,
   "language": "TypeScript",
   "pushed_at": "2026-09-20",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 146,
+  "stars_delta_7d": 1,
+  "checked_at": "2026-12-28"
 }

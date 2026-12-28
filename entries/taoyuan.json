@@ -10,11 +10,14 @@
     "indie-game"
   ],
   "github": "https://github.com/setube/taoyuan",
-  "stars": 631,
+  "stars": 638,
   "language": "TypeScript",
   "pushed_at": "2026-10-29",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 631,
+  "stars_delta_7d": 7,
+  "checked_at": "2026-12-28"
 }

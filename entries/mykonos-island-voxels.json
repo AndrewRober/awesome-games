@@ -11,11 +11,14 @@
   ],
   "github": "https://github.com/boona13/mykonos-island-voxels",
   "license": "MIT",
-  "stars": 1075,
+  "stars": 1076,
   "language": "JavaScript",
   "pushed_at": "2026-05-14",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 1075,
+  "stars_delta_7d": 1,
+  "checked_at": "2026-12-28"
 }

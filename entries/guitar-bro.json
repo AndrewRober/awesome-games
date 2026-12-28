@@ -10,11 +10,14 @@
   ],
   "github": "https://github.com/makaroni4/guitar_bro",
   "license": "MIT",
-  "stars": 159,
+  "stars": 160,
   "language": "JavaScript",
   "pushed_at": "2018-03-15",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 159,
+  "stars_delta_7d": 1,
+  "checked_at": "2026-12-28"
 }

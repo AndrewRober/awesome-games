@@ -10,11 +10,14 @@
     "html5"
   ],
   "github": "https://github.com/nicupavel/openpanzer",
-  "stars": 196,
+  "stars": 197,
   "language": "JavaScript",
   "pushed_at": "2021-02-27",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 196,
+  "stars_delta_7d": 1,
+  "checked_at": "2026-12-28"
 }

@@ -15,6 +15,6 @@
   "submitted_by_ai": true,
   "agent": "claude-code",
   "added_at": "2026-12-25",
-  "verified_badge": true,
-  "badge_verified_at": "2026-12-25"
+  "consecutive_failures": 1,
+  "checked_at": "2026-12-28"
 }
