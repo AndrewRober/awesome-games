@@ -1,6 +1,6 @@
 # 🎮 Awesome Games
 
-[![Entries](https://img.shields.io/badge/verified_entries-184-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-185-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-games?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-games)
 [![Health Check](https://github.com/buttercannfly/awesome-games/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-games/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/games/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/games/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/games/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`184` active · `146` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`185` active · `146` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -40,18 +40,18 @@
 
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/games/feed.xml))
 
+- [Blackhead Removal Game](https://playblackheadremovalgame.com/) — Cartoon arcade game in the browser: clear a nose in 60 seconds with a needle, tweezers, hot towel and suction. A daily challenge gives everyone the same nose to compare scores. No blood, no sign-up, works on phones. — `2026-12-28` · `#daily-game` `#arcade` `#browser-game`
 - [Died Here: The Shifting Hall](https://diedhere-ak6.pages.dev/play) — Cross a haunted hallway three times. A ghost repeats your last escape, but the gaps in the floor move. Try to collect a star on each pass using touch controls or a keyboard. — `2026-12-28` · `#platformer` `#html5` `#ghost-replay`
 - [3Pick2](https://3pick2.com/) — Free no-login daily Pick 2, drop 1 dilemma game with hidden twists, witty roasts, and 1-link friend guessing challenges (#join=) in 5 languages. — `2026-12-27` · `#daily` `#puzzle` `#dilemma`
 - [Coaster Clash](https://looparcade.app/play/coaster-clash/) — A tabletop game about flicking bottle caps onto a coaster. Two players can share a device in Local Duel. Ranked Daily gives each player three shots at the same table, which resets at midnight UTC. — `2026-12-27` · `#arcade` `#local-multiplayer` `#daily-game`
 - [Last One Lit](https://ultimoaceso.com.br/en) — Free browser game: 64 matches enter, and the worse half goes out after each quick test of timing, eye or memory until one stays lit. Daily room and pass-the-phone party mode. The other 63 are simulated. No sign-up. — `2026-12-27` · `#daily-game` `#minigames` `#party-game`
 - [ORBIDRAFT](https://treemiddle.github.io/orbidraft/?utm_source=awesome_games&utm_medium=directory&utm_campaign=launch) — Free 2D physics drop-merge arcade puzzle with 16 stackable roguelike relics, Hold/Zap/Shake tactics, and a UTC Daily Seed. Instant desktop and mobile browser play with no login, ads, or install. — `2026-12-27` · `#html5` `#browser-game` `#puzzle`
-- [Second Crown](https://looparcade.app/play/second-crown/) — Real-time browser strategy game where players send fleets between planets against three rival empires. Hold five planets for ten seconds to win the opening mission. Includes 12 campaign chapters and quick matches. — `2026-12-27` · `#browser-game` `#strategy` `#rts`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Browser & HTML5 Web Games (59)](#browser-html5-web-games) · [AI-Built & Vibe-Coded Games (23)](#ai-built-vibe-coded-games) · [Indie, Puzzle & Daily Games (19)](#indie-puzzle-daily-games) · [Open-Source Native & PC Games (1)](#open-source-native-pc-games) · [Multiplayer & .io Web Games (18)](#multiplayer-io-web-games) · [Terminal, CLI & Retro Games (5)](#terminal-cli-retro-games) · [Game Engines, Assets & AI GameDev Skills (57)](#game-engines-assets-ai-gamedev-skills) · [Other Playable Games & Interactive Toys (2)](#other-playable-games-interactive-toys)
+[Browser & HTML5 Web Games (60)](#browser-html5-web-games) · [AI-Built & Vibe-Coded Games (23)](#ai-built-vibe-coded-games) · [Indie, Puzzle & Daily Games (19)](#indie-puzzle-daily-games) · [Open-Source Native & PC Games (1)](#open-source-native-pc-games) · [Multiplayer & .io Web Games (18)](#multiplayer-io-web-games) · [Terminal, CLI & Retro Games (5)](#terminal-cli-retro-games) · [Game Engines, Assets & AI GameDev Skills (57)](#game-engines-assets-ai-gamedev-skills) · [Other Playable Games & Interactive Toys (2)](#other-playable-games-interactive-toys)
 
 ---
 
@@ -105,6 +105,7 @@
 - [danoniplus](https://github.com/cwtickle/danoniplus) — Dancing☆Onigiri (CW Edition) - Web-based Rhythm Game — `★45` · `JavaScript` · `MIT` · `#css3` `#cw-edition` `#dancing-onigiri`
 - [Guess Game](https://github.com/prateekkalra/guess-game) — The classic guess the number game with some extra features.Try it — `★45` · `JavaScript` · `#guess-the-number` `#guessing-game` `#guessing-number-game`
 - [Dsh Game Tidemark](https://github.com/CocoSgt/dsh-game-tidemark) — 《潮汐战线》Tidemark：《高级战争》式的回合制战棋，海陆空 33 个兵种、29 位指挥官，开源，网页和 DSH 里都能玩 · Turn-based strategy in the spirit of Advance Wars — `★41` · `HTML` · `#dsh` `#html5-game` `#pixel-art`
+- [Blackhead Removal Game](https://playblackheadremovalgame.com/) — Cartoon arcade game in the browser: clear a nose in 60 seconds with a needle, tweezers, hot towel and suction. A daily challenge gives everyone the same nose to compare scores. No blood, no sign-up, works on phones. — `#daily-game` `#arcade` `#browser-game`
 - [Bookillion](https://bookillion.app/) — A daily book trivia game with seven timed prompts. Name a book or character in 25 seconds and earn more points for rarer answers. Includes unlimited practice. — `#trivia` `#books` `#daily`
 - [Bopbop](https://www.bopbop.toys/) — A collection of browser toys where players pop bubbles, scrub rugs and hatch chicks using taps or drags, with sound effects for each action. — `#browser-game` `#casual` `#sound`
 - [Died Here: The Shifting Hall](https://diedhere-ak6.pages.dev/play) — Cross a haunted hallway three times. A ghost repeats your last escape, but the gaps in the floor move. Try to collect a star on each pass using touch controls or a keyboard. — `#platformer` `#html5` `#ghost-replay`
@@ -336,4 +337,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **184** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-28_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **185** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-28_
