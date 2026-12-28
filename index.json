@@ -111,8 +111,8 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 183,
-  "updated_at": "2026-12-27",
+  "entry_count": 184,
+  "updated_at": "2026-12-28",
   "entries": [
     {
       "slug": "godot",
@@ -3364,6 +3364,24 @@
       "submitted_by_ai": true,
       "agent": "antigravity",
       "added_at": "2026-12-19"
+    },
+    {
+      "slug": "died-here-the-shifting-hall",
+      "name": "Died Here: The Shifting Hall",
+      "url": "https://diedhere-ak6.pages.dev/play",
+      "description": "Cross a haunted hallway three times. A ghost repeats your last escape, but the gaps in the floor move. Try to collect a star on each pass using touch controls or a keyboard.",
+      "category": "browser-web-games",
+      "tags": [
+        "platformer",
+        "html5",
+        "ghost-replay",
+        "indie"
+      ],
+      "affiliation": true,
+      "submitted_by": "trungpro5398",
+      "submitted_by_ai": true,
+      "agent": "codex",
+      "added_at": "2026-12-28"
     },
     {
       "slug": "dlecentral-original-daily-games",
