@@ -1,0 +1,18 @@
+{
+  "name": "Block Puzzle Torture Jelly",
+  "url": "https://blockpuzzletorturejelly.com/",
+  "description": "Browser puzzle about packing jelly blocks into a tray and choosing where to cut the one that does not fit. 30 solver-checked levels, free hints, no sign-up. Independent game inspired by Block Puzzle by Hyeomgyu.",
+  "category": "indie-puzzle-daily",
+  "tags": [
+    "puzzle",
+    "logic",
+    "browser-game",
+    "mobile",
+    "free"
+  ],
+  "affiliation": true,
+  "submitted_by": "love05021103-ctrl",
+  "submitted_by_ai": true,
+  "agent": "claude-code",
+  "added_at": "2026-12-28"
+}
