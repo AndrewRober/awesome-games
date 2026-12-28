@@ -34,6 +34,7 @@ browser-web-games, ai-vibe-coded-games, indie-puzzle-daily, open-source-games, m
 - https://github.com/buttercannfly/awesome-ai-skills — Cross-Platform Agent Skills (SKILL.md) for Codex, Cursor, Copilot, OpenClaw & Antigravity
 
 ## Top Active Entries (60 / 188)
+- [WindPark](https://windparksim.com/) [★0] (open-source-games): Windows 10/11 standalone deep-technical simulation game of a utility-scale wind power plant.
 - [VIRO: Be the Outbreak](https://littledungeons.github.io/viro/) (browser-web-games): 3D swarm game in Rust and WebGPU: start with six infected and steer the crowd through a toy clay city before the cure is ready. The first city is free in the browser with no sign-up; the full game with five cities is a paid download.
 - [Godot Engine](https://github.com/godotengine/godot) [★122k] (gamedev-tools-skills): Feature-packed, cross-platform, MIT-licensed 2D and 3D open-source game engine supporting Web/HTML5 export.
 - [Mindustry](https://github.com/Anuken/Mindustry) [★30.2k] (open-source-games): Open-source cross-platform automation tower-defense and sandbox factory-building game with multiplayer and mods.
@@ -93,6 +94,5 @@ browser-web-games, ai-vibe-coded-games, indie-puzzle-daily, open-source-games, m
 - [Onslaught Arena](https://github.com/lostdecade/onslaught_arena) [★204] (browser-web-games): Fight off hordes of classic medieval monsters in this fast paced arcade shooter!
 - [thehumanbox](https://github.com/1homsi/thehumanbox) [★204] (ai-vibe-coded-games): Civilization sandbox. Tribes invent their own languages, cultures and wars, from the stone age to computers. Built in Rust and WebAssembly, runs entirely on your device.
 - [Third Person MC](https://github.com/hexianWeb/Third-Person-MC) [★198] (gamedev-tools-skills): Three.js web version Minecraft in browser
-- [openpanzer](https://github.com/nicupavel/openpanzer) [★196] (browser-web-games): Javascript/HTML5 rewrite of Panzer General 2 game
 
 _(Showing top 60 of 188 active entries by stars. Fetch https://raw.githubusercontent.com/buttercannfly/awesome-games/main/index.json for the complete catalog.)_

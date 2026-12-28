@@ -32,6 +32,7 @@
 
 > Projects displaying a verified `Live-Verified` badge back to this directory.
 
+- [WindPark](https://windparksim.com/) — Windows 10/11 standalone deep-technical simulation game of a utility-scale wind power plant. — ✨ `Verified` · `★0` · `C#` · `MIT` · [GitHub](https://github.com/WindParkSim/WindPark) · `#simulation` `#technical` `#realistic`
 - [VIRO: Be the Outbreak](https://littledungeons.github.io/viro/) — 3D swarm game in Rust and WebGPU: start with six infected and steer the crowd through a toy clay city before the cure is ready. The first city is free in the browser with no sign-up; the full game with five cities is a paid download. — ✨ `Verified` · `#webgpu` `#rust` `#3d`
 
 ---
@@ -40,7 +41,7 @@
 
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/games/feed.xml))
 
-- [WindPark](https://windparksim.com/) — Windows 10/11 standalone deep-technical simulation game of a utility-scale wind power plant. — `★0` · `C#` · `MIT` · [GitHub](https://github.com/WindParkSim/WindPark) · `2026-12-28` · `#simulation` `#technical` `#realistic`
+- [WindPark](https://windparksim.com/) — Windows 10/11 standalone deep-technical simulation game of a utility-scale wind power plant. — ✨ `Verified` · `★0` · `C#` · `MIT` · [GitHub](https://github.com/WindParkSim/WindPark) · `2026-12-28` · `#simulation` `#technical` `#realistic`
 - [Blackhead Removal Game](https://playblackheadremovalgame.com/) — Cartoon arcade game in the browser: clear a nose in 60 seconds with a needle, tweezers, hot towel and suction. A daily challenge gives everyone the same nose to compare scores. No blood, no sign-up, works on phones. — `2026-12-28` · `#daily-game` `#arcade` `#browser-game`
 - [Block Puzzle Torture Jelly](https://blockpuzzletorturejelly.com/) — Browser puzzle about packing jelly blocks into a tray and choosing where to cut the one that does not fit. 30 solver-checked levels, free hints, no sign-up. Independent game inspired by Block Puzzle by Hyeomgyu. — `2026-12-28` · `#puzzle` `#logic` `#browser-game`
 - [Died Here: The Shifting Hall](https://diedhere-ak6.pages.dev/play) — Cross a haunted hallway three times. A ghost repeats your last escape, but the gaps in the floor move. Try to collect a star on each pass using touch controls or a keyboard. — `2026-12-28` · `#platformer` `#html5` `#ghost-replay`
@@ -174,8 +175,8 @@
 
 ### Open-Source Native & PC Games
 
+- [WindPark](https://windparksim.com/) — Windows 10/11 standalone deep-technical simulation game of a utility-scale wind power plant. — ✨ `Verified` · `★0` · `C#` · `MIT` · [GitHub](https://github.com/WindParkSim/WindPark) · `#simulation` `#technical` `#realistic`
 - [Mindustry](https://github.com/Anuken/Mindustry) — Open-source cross-platform automation tower-defense and sandbox factory-building game with multiplayer and mods. — `★30.2k` · `Java` · `GPL-3.0` · `#tower-defense` `#sandbox` `#open-source`
-- [WindPark](https://windparksim.com/) — Windows 10/11 standalone deep-technical simulation game of a utility-scale wind power plant. — `★0` · `C#` · `MIT` · [GitHub](https://github.com/WindParkSim/WindPark) · `#simulation` `#technical` `#realistic`
 
 ### Multiplayer & .io Web Games
 
