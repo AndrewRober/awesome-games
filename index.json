@@ -111,7 +111,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 188,
+  "entry_count": 189,
   "updated_at": "2026-12-28",
   "entries": [
     {
@@ -3665,6 +3665,25 @@
       "submitted_by_ai": true,
       "agent": "antigravity",
       "added_at": "2026-12-27"
+    },
+    {
+      "slug": "pass-the-fire-chaharshanbe-suri",
+      "name": "Pass the Fire: Chaharshanbe Suri",
+      "url": "https://haftseentable.com/chaharshanbe-suri",
+      "description": "Free browser game about the Persian fire-jumping night: write a worry, burn it, leap over the flames, then pass your fire to friends by link. Your fire changes as the chain grows. English and Persian, no sign-up.",
+      "category": "browser-web-games",
+      "tags": [
+        "html5",
+        "browser-game",
+        "nowruz",
+        "persian",
+        "social"
+      ],
+      "affiliation": true,
+      "submitted_by": "AIdevdoer",
+      "submitted_by_ai": true,
+      "agent": "claude-code",
+      "added_at": "2026-12-28"
     },
     {
       "slug": "play-dle-games",
