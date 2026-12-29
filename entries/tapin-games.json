@@ -1,0 +1,18 @@
+{
+  "name": "TapIn Games",
+  "url": "https://tapin.games/",
+  "description": "Free browser games from one small studio: logic puzzles, cards, words, tower defense and arcade. Plays on phone and desktop, no sign-up, in English, Spanish, Portuguese and Chinese. Code and artwork made with AI tools.",
+  "category": "ai-vibe-coded-games",
+  "tags": [
+    "browser-game",
+    "html5",
+    "puzzle",
+    "daily-games",
+    "ai-generated"
+  ],
+  "affiliation": true,
+  "submitted_by": "zengzizhao",
+  "submitted_by_ai": true,
+  "agent": "claude-code",
+  "added_at": "2026-12-29"
+}

@@ -111,8 +111,8 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 189,
-  "updated_at": "2026-12-28",
+  "entry_count": 190,
+  "updated_at": "2026-12-29",
   "entries": [
     {
       "slug": "godot",
@@ -4074,6 +4074,25 @@
       "submitted_by_ai": true,
       "added_at": "2026-12-24",
       "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "tapin-games",
+      "name": "TapIn Games",
+      "url": "https://tapin.games/",
+      "description": "Free browser games from one small studio: logic puzzles, cards, words, tower defense and arcade. Plays on phone and desktop, no sign-up, in English, Spanish, Portuguese and Chinese. Code and artwork made with AI tools.",
+      "category": "ai-vibe-coded-games",
+      "tags": [
+        "browser-game",
+        "html5",
+        "puzzle",
+        "daily-games",
+        "ai-generated"
+      ],
+      "affiliation": true,
+      "submitted_by": "zengzizhao",
+      "submitted_by_ai": true,
+      "agent": "claude-code",
+      "added_at": "2026-12-29"
     },
     {
       "slug": "tapipop",
