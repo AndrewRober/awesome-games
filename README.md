@@ -1,6 +1,6 @@
 # 🎮 Awesome Games
 
-[![Entries](https://img.shields.io/badge/verified_entries-190-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-191-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-games?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-games)
 [![Health Check](https://github.com/buttercannfly/awesome-games/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-games/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/games/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/games/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/games/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`190` active · `147` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`191` active · `147` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -48,18 +48,18 @@
 
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/games/feed.xml))
 
+- [Biscuit Lane Detective](https://tapin.games/game/biscuit-lane-detective) — Free logic grid puzzle: match animals, places and objects from the clues, then name the culprit. Every case can be solved without guessing, with regular levels and a daily case. No sign-up. Made with AI tools. — `2026-12-29` · `#puzzle` `#logic` `#daily`
 - [TapIn Games](https://tapin.games/) — Free browser games from one small studio: logic puzzles, cards, words, tower defense and arcade. Plays on phone and desktop, no sign-up, in English, Spanish, Portuguese and Chinese. Code and artwork made with AI tools. — `2026-12-29` · `#browser-game` `#html5` `#puzzle`
 - [WindPark](https://windparksim.com/) — Windows 10/11 standalone deep-technical simulation game of a utility-scale wind power plant. — ✨ `Verified` · `★0` · `C#` · `MIT` · [GitHub](https://github.com/WindParkSim/WindPark) · `2026-12-28` · `#simulation` `#technical` `#realistic`
 - [Blackhead Removal Game](https://playblackheadremovalgame.com/) — Cartoon arcade game in the browser: clear a nose in 60 seconds with a needle, tweezers, hot towel and suction. A daily challenge gives everyone the same nose to compare scores. No blood, no sign-up, works on phones. — `2026-12-28` · `#daily-game` `#arcade` `#browser-game`
 - [Block Puzzle Torture Jelly](https://blockpuzzletorturejelly.com/) — Browser puzzle about packing jelly blocks into a tray and choosing where to cut the one that does not fit. 30 solver-checked levels, free hints, no sign-up. Independent game inspired by Block Puzzle by Hyeomgyu. — `2026-12-28` · `#puzzle` `#logic` `#browser-game`
 - [Died Here: The Shifting Hall](https://diedhere-ak6.pages.dev/play) — Cross a haunted hallway three times. A ghost repeats your last escape, but the gaps in the floor move. Try to collect a star on each pass using touch controls or a keyboard. — `2026-12-28` · `#platformer` `#html5` `#ghost-replay`
-- [Magestican Studios: Games for Kids by Age](https://magesticanstudios.com/games-for-kids.html) — Free browser games for kids, sorted by age: 3 to 5, 6 to 8 and 9 to 12. No ads, no sign-up, nothing to download. Made for my own family. — `2026-12-28` · `#kids` `#family` `#html5`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Browser & HTML5 Web Games (62)](#browser-html5-web-games) · [AI-Built & Vibe-Coded Games (24)](#ai-built-vibe-coded-games) · [Indie, Puzzle & Daily Games (20)](#indie-puzzle-daily-games) · [Open-Source Native & PC Games (2)](#open-source-native-pc-games) · [Multiplayer & .io Web Games (18)](#multiplayer-io-web-games) · [Terminal, CLI & Retro Games (5)](#terminal-cli-retro-games) · [Game Engines, Assets & AI GameDev Skills (57)](#game-engines-assets-ai-gamedev-skills) · [Other Playable Games & Interactive Toys (2)](#other-playable-games-interactive-toys)
+[Browser & HTML5 Web Games (62)](#browser-html5-web-games) · [AI-Built & Vibe-Coded Games (24)](#ai-built-vibe-coded-games) · [Indie, Puzzle & Daily Games (21)](#indie-puzzle-daily-games) · [Open-Source Native & PC Games (2)](#open-source-native-pc-games) · [Multiplayer & .io Web Games (18)](#multiplayer-io-web-games) · [Terminal, CLI & Retro Games (5)](#terminal-cli-retro-games) · [Game Engines, Assets & AI GameDev Skills (57)](#game-engines-assets-ai-gamedev-skills) · [Other Playable Games & Interactive Toys (2)](#other-playable-games-interactive-toys)
 
 ---
 
@@ -165,6 +165,7 @@
 - [Celery Leaf Lab (18+)](https://celery-web.github.io/leaf-lab/pack.html?race=14&lang=en#picks=AAAAAACBACAAAA) — 18+ card puzzle. Keep one of three cards per pack to beat a 7/8 run and fill eight Bronze slots in 14 packs. Free, no login, wallet or prizes. An optional link previews separate paid BNB Chain draws, random and nonrefundable once accepted. — `★0` · `HTML` · `MIT` · [GitHub](https://github.com/celery-web/leaf-lab) · `#card-game` `#puzzle` `#html5`
 - [DraftBlind](https://draftblind.com/) — Free daily blind sports draft browser game (NBA 82-0, Soccer 38-0, NFL 17-0) with hidden eras and ratings (??), 5 slots + 1 bench, and an MIT vanilla JS 720-permutation optimal lineup solver. No login, no ads. — `★0` · `JavaScript` · `MIT` · [GitHub](https://github.com/sunrain113/blind-draft-720-solver) · `#daily-game` `#sports` `#puzzle`
 - [3Pick2](https://3pick2.com/) — Free no-login daily Pick 2, drop 1 dilemma game with hidden twists, witty roasts, and 1-link friend guessing challenges (#join=) in 5 languages. — `#daily` `#puzzle` `#dilemma`
+- [Biscuit Lane Detective](https://tapin.games/game/biscuit-lane-detective) — Free logic grid puzzle: match animals, places and objects from the clues, then name the culprit. Every case can be solved without guessing, with regular levels and a daily case. No sign-up. Made with AI tools. — `#puzzle` `#logic` `#daily`
 - [Block Puzzle Torture Jelly](https://blockpuzzletorturejelly.com/) — Browser puzzle about packing jelly blocks into a tray and choosing where to cut the one that does not fit. 30 solver-checked levels, free hints, no sign-up. Independent game inspired by Block Puzzle by Hyeomgyu. — `#puzzle` `#logic` `#browser-game`
 - [Chainlet](https://chainlet.online/) — Free daily browser word-chain game: answer five category prompts where each answer starts with the last letter of the previous one, and rarer answers score higher. No login required; optional one-time Unlimited mode. — `#daily-game` `#word-game` `#trivia`
 - [Coaster Clash](https://looparcade.app/play/coaster-clash/) — A tabletop game about flicking bottle caps onto a coaster. Two players can share a device in Local Duel. Ranked Daily gives each player three shots at the same table, which resets at midnight UTC. — `#arcade` `#local-multiplayer` `#daily-game`
@@ -350,4 +351,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **190** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-29_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **191** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-29_

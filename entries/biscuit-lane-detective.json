@@ -1,0 +1,18 @@
+{
+  "name": "Biscuit Lane Detective",
+  "url": "https://tapin.games/game/biscuit-lane-detective",
+  "description": "Free logic grid puzzle: match animals, places and objects from the clues, then name the culprit. Every case can be solved without guessing, with regular levels and a daily case. No sign-up. Made with AI tools.",
+  "category": "indie-puzzle-daily",
+  "tags": [
+    "puzzle",
+    "logic",
+    "daily",
+    "browser-game",
+    "detective"
+  ],
+  "affiliation": true,
+  "submitted_by": "zengzizhao",
+  "submitted_by_ai": true,
+  "agent": "claude-code",
+  "added_at": "2026-12-29"
+}

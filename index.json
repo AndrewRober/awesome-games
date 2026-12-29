@@ -111,7 +111,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 190,
+  "entry_count": 191,
   "updated_at": "2026-12-29",
   "entries": [
     {
@@ -3447,6 +3447,25 @@
       "submitted_by_ai": false,
       "added_at": "2026-12-27",
       "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "biscuit-lane-detective",
+      "name": "Biscuit Lane Detective",
+      "url": "https://tapin.games/game/biscuit-lane-detective",
+      "description": "Free logic grid puzzle: match animals, places and objects from the clues, then name the culprit. Every case can be solved without guessing, with regular levels and a daily case. No sign-up. Made with AI tools.",
+      "category": "indie-puzzle-daily",
+      "tags": [
+        "puzzle",
+        "logic",
+        "daily",
+        "browser-game",
+        "detective"
+      ],
+      "affiliation": true,
+      "submitted_by": "zengzizhao",
+      "submitted_by_ai": true,
+      "agent": "claude-code",
+      "added_at": "2026-12-29"
     },
     {
       "slug": "blackhead-removal-game",
