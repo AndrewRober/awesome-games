@@ -1,0 +1,23 @@
+{
+  "name": "CrowdGuess",
+  "url": "https://minigamedaily.com/",
+  "description": "Free daily consensus survey game with 1,004 original everyday prompts, a 2x confidence bet, and async two-player Mind Meld word-convergence duels. Zero signup, zero ads.",
+  "category": "indie-puzzle-daily",
+  "tags": [
+    "daily-game",
+    "trivia",
+    "puzzle",
+    "browser-game",
+    "vanilla-js"
+  ],
+  "github": "https://github.com/sunrain113/rarity-trivia-scorer-js",
+  "license": "MIT",
+  "affiliation": true,
+  "submitted_by": "sunrain113",
+  "submitted_by_ai": true,
+  "agent": "antigravity",
+  "added_at": "2026-12-29",
+  "pushed_at": "2026-12-28",
+  "stars": 0,
+  "language": "JavaScript"
+}
