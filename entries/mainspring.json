@@ -1,0 +1,15 @@
+{
+  "name": "mainSpring",
+  "url": "https://mainspring.live",
+  "description": "Free-to-play collectible card game with ranked Arena drafts that are free to enter, ranked Best of 3 matches with your own decks, private rooms and offline practice. Built by one person with Claude Code, with AI-made card art.",
+  "category": "ai-vibe-coded-games",
+  "tags": [
+    "card-game",
+    "strategy",
+    "multiplayer"
+  ],
+  "affiliation": true,
+  "submitted_by": "mainSpring-dev",
+  "submitted_by_ai": false,
+  "added_at": "2026-12-30"
+}
