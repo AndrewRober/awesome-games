@@ -111,7 +111,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 197,
+  "entry_count": 198,
   "updated_at": "2026-12-30",
   "entries": [
     {
@@ -4288,6 +4288,22 @@
       "added_at": "2026-12-25",
       "consecutive_failures": 1,
       "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "walk-and-guess",
+      "name": "Walk and Guess",
+      "url": "https://walkandguess.com/?utm_source=buttercannfly_games",
+      "description": "Free, ad-free, zero-login 3D city-walking geography game across hundreds of historic world cities in 180+ countries (with new ones added regularly), featuring real-time weather, cultural cards, and city-themed 3D outfit swaps.",
+      "category": "browser-web-games",
+      "tags": [
+        "3d",
+        "browser-game",
+        "geography",
+        "indie"
+      ],
+      "submitted_by": "Goople95",
+      "submitted_by_ai": false,
+      "added_at": "2026-12-30"
     },
     {
       "slug": "wonderlings",
