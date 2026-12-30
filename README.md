@@ -1,6 +1,6 @@
 # 🎮 Awesome Games
 
-[![Entries](https://img.shields.io/badge/verified_entries-195-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-196-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-games?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-games)
 [![Health Check](https://github.com/buttercannfly/awesome-games/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-games/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/games/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/games/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/games/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`195` active · `149` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`196` active · `149` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -48,18 +48,18 @@
 
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/games/feed.xml))
 
+- [Deep-seated Signal](https://deep-seated-signal.online/?utm_source=awesome_games&utm_medium=directory&utm_campaign=coop_playtest) — Free browser mining game for solo play or online co-op with up to eight players. Dig steps to return with ore, upgrade equipment, and compete on a depth leaderboard. — `2026-12-30` · `#browser-game` `#multiplayer` `#indie`
 - [Lantern Dynasty](https://lanterndynasty.com/play/?utm_source=awesome_games&utm_medium=directory&utm_campaign=browser_launch) — Online action RPG for desktop browsers. Choose from seven schools and hunt monsters in parties of up to five. Ages 16+. A free account is required and optional purchases include randomized items. — `2026-12-30` · `#mmorpg` `#multiplayer` `#browser-game`
 - [Lion Life Simulator](https://zoomygames.com/games/lion-life-simulator) — Free 3D open-world browser game: play a rich lion in a suit with a mansion, cars, a helicopter and a jet, and explore an island with races, coins and photo spots. No download or sign-up. Built with Claude Code and three.js. — `2026-12-30` · `#browser-game` `#3d` `#threejs`
 - [Color Matching Game](https://colormatchinggame.io/) — Free browser subtractive paint-mixing and RYB color-harmony puzzle powered by a 10-band Kubelka-Munk pigment model and CIEDE2000 Hex-to-paint solver. Zero signup, zero ads. — `★0` · `JavaScript` · `MIT` · [GitHub](https://github.com/sunrain113/kubelka-munk-paint-mixer-js) · `2026-12-29` · `#daily-game` `#puzzle` `#color`
 - [CrowdGuess](https://minigamedaily.com/) — Free daily consensus survey game with 1,004 original everyday prompts, a 2x confidence bet, and async two-player Mind Meld word-convergence duels. Zero signup, zero ads. — `★0` · `JavaScript` · `MIT` · [GitHub](https://github.com/sunrain113/rarity-trivia-scorer-js) · `2026-12-29` · `#daily-game` `#trivia` `#puzzle`
 - [Biscuit Lane Detective](https://tapin.games/game/biscuit-lane-detective) — Free logic grid puzzle: match animals, places and objects from the clues, then name the culprit. Every case can be solved without guessing, with regular levels and a daily case. No sign-up. Made with AI tools. — `2026-12-29` · `#puzzle` `#logic` `#daily`
-- [TapIn Games](https://tapin.games/) — Free browser games from one small studio: logic puzzles, cards, words, tower defense and arcade. Plays on phone and desktop, no sign-up, in English, Spanish, Portuguese and Chinese. Code and artwork made with AI tools. — `2026-12-29` · `#browser-game` `#html5` `#puzzle`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Browser & HTML5 Web Games (63)](#browser-html5-web-games) · [AI-Built & Vibe-Coded Games (25)](#ai-built-vibe-coded-games) · [Indie, Puzzle & Daily Games (23)](#indie-puzzle-daily-games) · [Open-Source Native & PC Games (2)](#open-source-native-pc-games) · [Multiplayer & .io Web Games (18)](#multiplayer-io-web-games) · [Terminal, CLI & Retro Games (5)](#terminal-cli-retro-games) · [Game Engines, Assets & AI GameDev Skills (57)](#game-engines-assets-ai-gamedev-skills) · [Other Playable Games & Interactive Toys (2)](#other-playable-games-interactive-toys)
+[Browser & HTML5 Web Games (63)](#browser-html5-web-games) · [AI-Built & Vibe-Coded Games (25)](#ai-built-vibe-coded-games) · [Indie, Puzzle & Daily Games (23)](#indie-puzzle-daily-games) · [Open-Source Native & PC Games (2)](#open-source-native-pc-games) · [Multiplayer & .io Web Games (19)](#multiplayer-io-web-games) · [Terminal, CLI & Retro Games (5)](#terminal-cli-retro-games) · [Game Engines, Assets & AI GameDev Skills (57)](#game-engines-assets-ai-gamedev-skills) · [Other Playable Games & Interactive Toys (2)](#other-playable-games-interactive-toys)
 
 ---
 
@@ -210,6 +210,7 @@
 - [13](https://github.com/eliasku/13) — Fast-action P2P multiplayer game 13 (js13k-2022) — `★100` · `TypeScript` · `#browser-game` `#game` `#javascript`
 - [tessel](https://github.com/gvtulder/tessel) — A colorful open source tile game. Place tiles with matching colors to make shapes and fill the board. Play online or install the app! — `★87` · `TypeScript` · `GPL-3.0` · `#game` `#html5-game` `#puzzle-game`
 - [librehold](https://github.com/librehold-game/librehold) — A free, open-source browser strategy game: grow a settlement from a hut to a castle, raise an army, raid and conquer. — `★70` · `Go` · `AGPL-3.0` · `#browser-game` `#contributions-welcome` `#golang`
+- [Deep-seated Signal](https://deep-seated-signal.online/?utm_source=awesome_games&utm_medium=directory&utm_campaign=coop_playtest) — Free browser mining game for solo play or online co-op with up to eight players. Dig steps to return with ore, upgrade equipment, and compete on a depth leaderboard. — `#browser-game` `#multiplayer` `#indie`
 - [Dust Circuit](https://dustcircuit.designmaster.com.br/?utm_source=awesome-games&utm_medium=referral&utm_campaign=browser) — Isometric armed racing game with rockets, mines and power boxes: a long campaign, Battle Royale, Knockout and online rooms with friends or bots. Plays in the browser with no sign-up. — `#browser-game` `#racing` `#multiplayer`
 - [World Mog Battle](https://worldmogbattle.pages.dev/) — Browser game where every country competes with its players' selfies, rated on-device. Every 12 hours the weakest country falls and is annexed by a neighbour. — `#browser-game` `#multiplayer` `#mog`
 
@@ -355,4 +356,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **195** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-30_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **196** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-30_
