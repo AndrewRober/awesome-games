@@ -1,6 +1,6 @@
 # 🎮 Awesome Games
 
-[![Entries](https://img.shields.io/badge/verified_entries-194-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-195-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-games?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-games)
 [![Health Check](https://github.com/buttercannfly/awesome-games/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-games/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/games/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/games/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/games/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`194` active · `149` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`195` active · `149` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -49,17 +49,17 @@
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/games/feed.xml))
 
 - [Lantern Dynasty](https://lanterndynasty.com/play/?utm_source=awesome_games&utm_medium=directory&utm_campaign=browser_launch) — Online action RPG for desktop browsers. Choose from seven schools and hunt monsters in parties of up to five. Ages 16+. A free account is required and optional purchases include randomized items. — `2026-12-30` · `#mmorpg` `#multiplayer` `#browser-game`
+- [Lion Life Simulator](https://zoomygames.com/games/lion-life-simulator) — Free 3D open-world browser game: play a rich lion in a suit with a mansion, cars, a helicopter and a jet, and explore an island with races, coins and photo spots. No download or sign-up. Built with Claude Code and three.js. — `2026-12-30` · `#browser-game` `#3d` `#threejs`
 - [Color Matching Game](https://colormatchinggame.io/) — Free browser subtractive paint-mixing and RYB color-harmony puzzle powered by a 10-band Kubelka-Munk pigment model and CIEDE2000 Hex-to-paint solver. Zero signup, zero ads. — `★0` · `JavaScript` · `MIT` · [GitHub](https://github.com/sunrain113/kubelka-munk-paint-mixer-js) · `2026-12-29` · `#daily-game` `#puzzle` `#color`
 - [CrowdGuess](https://minigamedaily.com/) — Free daily consensus survey game with 1,004 original everyday prompts, a 2x confidence bet, and async two-player Mind Meld word-convergence duels. Zero signup, zero ads. — `★0` · `JavaScript` · `MIT` · [GitHub](https://github.com/sunrain113/rarity-trivia-scorer-js) · `2026-12-29` · `#daily-game` `#trivia` `#puzzle`
 - [Biscuit Lane Detective](https://tapin.games/game/biscuit-lane-detective) — Free logic grid puzzle: match animals, places and objects from the clues, then name the culprit. Every case can be solved without guessing, with regular levels and a daily case. No sign-up. Made with AI tools. — `2026-12-29` · `#puzzle` `#logic` `#daily`
 - [TapIn Games](https://tapin.games/) — Free browser games from one small studio: logic puzzles, cards, words, tower defense and arcade. Plays on phone and desktop, no sign-up, in English, Spanish, Portuguese and Chinese. Code and artwork made with AI tools. — `2026-12-29` · `#browser-game` `#html5` `#puzzle`
-- [WindPark](https://windparksim.com/) — Windows 10/11 standalone deep-technical simulation game of a utility-scale wind power plant. — ✨ `Verified` · `★0` · `C#` · `MIT` · [GitHub](https://github.com/WindParkSim/WindPark) · `2026-12-28` · `#simulation` `#technical` `#realistic`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Browser & HTML5 Web Games (63)](#browser-html5-web-games) · [AI-Built & Vibe-Coded Games (24)](#ai-built-vibe-coded-games) · [Indie, Puzzle & Daily Games (23)](#indie-puzzle-daily-games) · [Open-Source Native & PC Games (2)](#open-source-native-pc-games) · [Multiplayer & .io Web Games (18)](#multiplayer-io-web-games) · [Terminal, CLI & Retro Games (5)](#terminal-cli-retro-games) · [Game Engines, Assets & AI GameDev Skills (57)](#game-engines-assets-ai-gamedev-skills) · [Other Playable Games & Interactive Toys (2)](#other-playable-games-interactive-toys)
+[Browser & HTML5 Web Games (63)](#browser-html5-web-games) · [AI-Built & Vibe-Coded Games (25)](#ai-built-vibe-coded-games) · [Indie, Puzzle & Daily Games (23)](#indie-puzzle-daily-games) · [Open-Source Native & PC Games (2)](#open-source-native-pc-games) · [Multiplayer & .io Web Games (18)](#multiplayer-io-web-games) · [Terminal, CLI & Retro Games (5)](#terminal-cli-retro-games) · [Game Engines, Assets & AI GameDev Skills (57)](#game-engines-assets-ai-gamedev-skills) · [Other Playable Games & Interactive Toys (2)](#other-playable-games-interactive-toys)
 
 ---
 
@@ -157,6 +157,7 @@
 - [Game Dna](https://github.com/lucemia/game-dna) — 100+ browser-game elements you hand to your coding agent: a small JS module, a prompt, and a playable demo — each cold-tested on games the agent never saw. — `★61` · `HTML` · `MIT` · `#agent-skills` `#ai-agents` `#browser-games`
 - [Volt 4wd](https://github.com/Xzhisan/volt-4wd) — 电光四驱 · VOLT 4WD ｜ 主打一个爽。40 辆赛车，9 条双向赛道，32 条捷径。连漂抵时，完美氮气。Free WebGL 2 arcade racing game for mobile and desktop. One offline HTML file. — `★50` · `JavaScript` · `MIT` · `#arcade-racing` `#browser-game` `#chinese`
 - [Ikar](https://ikar.xtrslab.com/) — Free browser flight simulator over the whole Earth with 103 aircraft and helicopters, live weather and live air traffic that the player can take over. No download or account. — `#flight-simulator` `#3d` `#threejs`
+- [Lion Life Simulator](https://zoomygames.com/games/lion-life-simulator) — Free 3D open-world browser game: play a rich lion in a suit with a mansion, cars, a helicopter and a jet, and explore an island with races, coins and photo spots. No download or sign-up. Built with Claude Code and three.js. — `#browser-game` `#3d` `#threejs`
 - [Smuk](https://smuk.xtrslab.com/?lang=en) — Free browser ski game with 37 real ski areas in Slovenia and Austria, built on laser-scanned terrain with live weather and online play with friends. No download or account. — `#skiing` `#3d` `#threejs`
 - [TapIn Games](https://tapin.games/) — Free browser games from one small studio: logic puzzles, cards, words, tower defense and arcade. Plays on phone and desktop, no sign-up, in English, Spanish, Portuguese and Chinese. Code and artwork made with AI tools. — `#browser-game` `#html5` `#puzzle`
 
@@ -354,4 +355,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **194** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-30_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **195** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-30_

@@ -1,0 +1,17 @@
+{
+  "name": "Lion Life Simulator",
+  "url": "https://zoomygames.com/games/lion-life-simulator",
+  "description": "Free 3D open-world browser game: play a rich lion in a suit with a mansion, cars, a helicopter and a jet, and explore an island with races, coins and photo spots. No download or sign-up. Built with Claude Code and three.js.",
+  "category": "ai-vibe-coded-games",
+  "tags": [
+    "browser-game",
+    "3d",
+    "threejs",
+    "open-world",
+    "simulation"
+  ],
+  "submitted_by": "zoomygames",
+  "submitted_by_ai": true,
+  "agent": "claude-code",
+  "added_at": "2026-12-30"
+}
