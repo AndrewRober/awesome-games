@@ -1,6 +1,6 @@
 # 🎮 Awesome Games
 
-[![Entries](https://img.shields.io/badge/verified_entries-198-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-199-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-games?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-games)
 [![Health Check](https://github.com/buttercannfly/awesome-games/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-games/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/games/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/games/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/games/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`198` active · `149` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`199` active · `149` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -48,18 +48,18 @@
 
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/games/feed.xml))
 
+- [Games Like Krillion](https://gameslikekrillion.me/) — Free browser trivia hub with 30 short games, led by a daily 7-prompt rare-answer quiz where rarer correct answers score higher. — `2026-12-31` · `#trivia` `#daily-game` `#word-puzzle`
 - [Deep-seated Signal](https://deep-seated-signal.online/?utm_source=awesome_games&utm_medium=directory&utm_campaign=coop_playtest) — Free browser mining game for solo play or online co-op with up to eight players. Dig steps to return with ore, upgrade equipment, and compete on a depth leaderboard. — `2026-12-30` · `#browser-game` `#multiplayer` `#indie`
 - [Lantern Dynasty](https://lanterndynasty.com/play/?utm_source=awesome_games&utm_medium=directory&utm_campaign=browser_launch) — Online action RPG for desktop browsers. Choose from seven schools and hunt monsters in parties of up to five. Ages 16+. A free account is required and optional purchases include randomized items. — `2026-12-30` · `#mmorpg` `#multiplayer` `#browser-game`
 - [Lion Life Simulator](https://zoomygames.com/games/lion-life-simulator) — Free 3D open-world browser game: play a rich lion in a suit with a mansion, cars, a helicopter and a jet, and explore an island with races, coins and photo spots. No download or sign-up. Built with Claude Code and three.js. — `2026-12-30` · `#browser-game` `#3d` `#threejs`
 - [mainSpring](https://mainspring.live/) — Free-to-play collectible card game with ranked Arena drafts that are free to enter, ranked Best of 3 matches with your own decks, private rooms and offline practice. Built by one person with Claude Code, with AI-made card art. — `2026-12-30` · `#card-game` `#strategy` `#multiplayer`
 - [Walk and Guess](https://walkandguess.com/?utm_source=buttercannfly_games) — Free, ad-free, zero-login 3D city-walking geography game across hundreds of historic world cities in 180+ countries (with new ones added regularly), featuring real-time weather, cultural cards, and city-themed 3D outfit swaps. — `2026-12-30` · `#3d` `#browser-game` `#geography`
-- [Color Matching Game](https://colormatchinggame.io/) — Free browser subtractive paint-mixing and RYB color-harmony puzzle powered by a 10-band Kubelka-Munk pigment model and CIEDE2000 Hex-to-paint solver. Zero signup, zero ads. — `★0` · `JavaScript` · `MIT` · [GitHub](https://github.com/sunrain113/kubelka-munk-paint-mixer-js) · `2026-12-29` · `#daily-game` `#puzzle` `#color`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Browser & HTML5 Web Games (64)](#browser-html5-web-games) · [AI-Built & Vibe-Coded Games (26)](#ai-built-vibe-coded-games) · [Indie, Puzzle & Daily Games (23)](#indie-puzzle-daily-games) · [Open-Source Native & PC Games (2)](#open-source-native-pc-games) · [Multiplayer & .io Web Games (19)](#multiplayer-io-web-games) · [Terminal, CLI & Retro Games (5)](#terminal-cli-retro-games) · [Game Engines, Assets & AI GameDev Skills (57)](#game-engines-assets-ai-gamedev-skills) · [Other Playable Games & Interactive Toys (2)](#other-playable-games-interactive-toys)
+[Browser & HTML5 Web Games (64)](#browser-html5-web-games) · [AI-Built & Vibe-Coded Games (26)](#ai-built-vibe-coded-games) · [Indie, Puzzle & Daily Games (24)](#indie-puzzle-daily-games) · [Open-Source Native & PC Games (2)](#open-source-native-pc-games) · [Multiplayer & .io Web Games (19)](#multiplayer-io-web-games) · [Terminal, CLI & Retro Games (5)](#terminal-cli-retro-games) · [Game Engines, Assets & AI GameDev Skills (57)](#game-engines-assets-ai-gamedev-skills) · [Other Playable Games & Interactive Toys (2)](#other-playable-games-interactive-toys)
 
 ---
 
@@ -177,6 +177,7 @@
 - [Coaster Clash](https://looparcade.app/play/coaster-clash/) — A tabletop game about flicking bottle caps onto a coaster. Two players can share a device in Local Duel. Ranked Daily gives each player three shots at the same table, which resets at midnight UTC. — `#arcade` `#local-multiplayer` `#daily-game`
 - [Daily Caffeine Higher or Lower](https://www.prefecturestea.com/daily-caffeine-quiz) — Free daily 5-round browser trivia game comparing caffeine in matcha, gyokuro, hojicha, Japanese bottled teas, and coffee using MAFF and USDA data. — `#daily-game` `#trivia` `#higher-or-lower`
 - [DleCentral Original Daily Games](https://dlecentral.com/play) — Collection of 14 original zero-login daily browser games including Telemoji Daily, Gumivoo, Numble, and ClueGrid Spies with UTC resets and local streak tracking. — `#original-games` `#daily-puzzles` `#telemoji`
+- [Games Like Krillion](https://gameslikekrillion.me/) — Free browser trivia hub with 30 short games, led by a daily 7-prompt rare-answer quiz where rarer correct answers score higher. — `#trivia` `#daily-game` `#word-puzzle`
 - [Kintsugi Sand](https://sand.deepfundai.com/) — Free browser HTML5 falling-sand block puzzle on a 96x144 grid (~131 KiB single file, zero install, zero login, zero cookies). Drop blocks into mineral sand grains and bridge wall-to-wall for Golden Seam clears. Endless and Daily Sand UTC modes. — `#browser-game` `#html5` `#puzzle`
 - [Last One Lit](https://ultimoaceso.com.br/en) — Free browser game: 64 matches enter, and the worse half goes out after each quick test of timing, eye or memory until one stays lit. Daily room and pass-the-phone party mode. The other 63 are simulated. No sign-up. — `#daily-game` `#minigames` `#party-game`
 - [Name That Nightmare](https://dldlstjq1212-spec.itch.io/name-that-nightmare) — Daily browser guessing game: a monster is built shape by shape and you name it before it is finished. Same seven puzzles for everyone each day, 9 languages, no sign-up. — `#daily` `#puzzle` `#browser-game`
@@ -358,4 +359,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **198** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-30_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **199** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-31_
